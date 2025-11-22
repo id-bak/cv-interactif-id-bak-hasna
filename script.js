@@ -7,5 +7,6 @@ btn.addEventListener("click", () => {
         btn.textContent = "Mode clair";
     } else {
         btn.textContent = "Mode sombre";
+
     }
 });
